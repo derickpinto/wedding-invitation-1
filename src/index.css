@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Poppins, sans-serif;
+  color: #1f1a16;
+  background:
+    radial-gradient(circle at 10% 12%, rgba(255, 226, 169, 0.45), transparent 35%),
+    radial-gradient(circle at 88% 8%, rgba(255, 190, 174, 0.38), transparent 30%),
+    linear-gradient(180deg, #fff7e8 0%, #fff3e1 50%, #fceede 100%);
+  overflow-x: hidden;
+}
+
+.font-kannada {
+  font-family: 'Noto Sans Kannada', sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}

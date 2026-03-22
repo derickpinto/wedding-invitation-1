@@ -1,0 +1,20 @@
+<svg width="620" height="620" viewBox="0 0 620 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="310" cy="310" r="232" stroke="#C08B2F" stroke-width="4" />
+  <circle cx="310" cy="310" r="190" stroke="#7A2424" stroke-width="2.2" stroke-dasharray="8 9" />
+  <circle cx="310" cy="310" r="144" stroke="#C08B2F" stroke-width="2" />
+  <circle cx="310" cy="310" r="84" stroke="#3E5F3F" stroke-width="2" />
+  <path d="M310 120L326 170L380 170L337 201L354 251L310 220L266 251L283 201L240 170L294 170L310 120Z" fill="#C08B2F" />
+  <path d="M310 500L326 450L380 450L337 419L354 369L310 400L266 369L283 419L240 450L294 450L310 500Z" fill="#7A2424" />
+  <path d="M120 310L170 294L170 240L201 283L251 266L220 310L251 354L201 337L170 380L170 326L120 310Z" fill="#C08B2F" />
+  <path d="M500 310L450 294L450 240L419 283L369 266L400 310L369 354L419 337L450 380L450 326L500 310Z" fill="#7A2424" />
+  <g stroke="#C08B2F" stroke-width="2.3">
+    <circle cx="310" cy="310" r="274" />
+    <circle cx="310" cy="310" r="300" />
+  </g>
+  <g fill="#3E5F3F">
+    <circle cx="310" cy="10" r="8" />
+    <circle cx="310" cy="610" r="8" />
+    <circle cx="10" cy="310" r="8" />
+    <circle cx="610" cy="310" r="8" />
+  </g>
+</svg>

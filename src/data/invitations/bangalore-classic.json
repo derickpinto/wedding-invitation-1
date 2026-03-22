@@ -1,0 +1,54 @@
+{
+    "bride_name": "Ananya R Iyer",
+    "groom_name": "Rohan S Bhat",
+    "wedding_date": "2026-09-20",
+    "wedding_time": "07:42 AM",
+    "venue": "The Leela Palace, Bengaluru",
+    "map_location": {
+        "label": "The Leela Palace",
+        "address": "23, Old Airport Road, HAL 2nd Stage, Kodihalli, Bengaluru, Karnataka 560008",
+        "maps_link": "https://maps.google.com/?q=The+Leela+Palace+Bengaluru",
+        "embed_url": "https://maps.google.com/maps?q=The%20Leela%20Palace%20Bengaluru&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    },
+    "family_names": [
+        "Iyer Family",
+        "Bhat Family"
+    ],
+    "events": {
+        "haldi": {
+            "title": "Haldi",
+            "date": "2026-09-18",
+            "time": "10:00 AM",
+            "venue": "Family Residence",
+            "details": "Turmeric blessing ceremony with close family and friends."
+        },
+        "mehendi": {
+            "title": "Mehendi",
+            "date": "2026-09-19",
+            "time": "05:00 PM",
+            "venue": "Courtyard Pavilion",
+            "details": "Henna evening with music, floral decor, and refreshments."
+        },
+        "muhurtham": {
+            "title": "Muhurtham",
+            "date": "2026-09-20",
+            "time": "07:42 AM",
+            "venue": "Temple Mandapam",
+            "details": "Sacred knot tying and blessings during the auspicious muhurtham."
+        },
+        "reception": {
+            "title": "Reception",
+            "date": "2026-09-20",
+            "time": "07:00 PM",
+            "venue": "Grand Ballroom",
+            "details": "An evening celebration and dinner with all guests."
+        }
+    },
+    "photo_gallery": [
+        "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "RSVP_link": "https://example.com/rsvp/ananya-rohan"
+}

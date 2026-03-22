@@ -1,0 +1,54 @@
+{
+    "bride_name": "Meera K Nair",
+    "groom_name": "Arjun V Rao",
+    "wedding_date": "2026-12-12",
+    "wedding_time": "08:15 AM",
+    "venue": "Bangalore Palace Grounds",
+    "map_location": {
+        "label": "Bangalore Palace Grounds",
+        "address": "Vasanth Nagar, Bengaluru, Karnataka 560052",
+        "maps_link": "https://maps.google.com/?q=Bangalore+Palace+Grounds",
+        "embed_url": "https://maps.google.com/maps?q=Bangalore%20Palace%20Grounds&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    },
+    "family_names": [
+        "Nair Family",
+        "Rao Family"
+    ],
+    "events": {
+        "haldi": {
+            "title": "Haldi",
+            "date": "2026-12-10",
+            "time": "09:30 AM",
+            "venue": "Lotus Courtyard",
+            "details": "Intimate haldi with floral drapes and live nadaswaram."
+        },
+        "mehendi": {
+            "title": "Mehendi",
+            "date": "2026-12-11",
+            "time": "06:00 PM",
+            "venue": "Royal Lawn",
+            "details": "Mehendi and sangeet-inspired evening with family performances."
+        },
+        "muhurtham": {
+            "title": "Muhurtham",
+            "date": "2026-12-12",
+            "time": "08:15 AM",
+            "venue": "Palace Mandap",
+            "details": "Traditional wedding rites and sacred vows at sunrise."
+        },
+        "reception": {
+            "title": "Reception",
+            "date": "2026-12-12",
+            "time": "07:30 PM",
+            "venue": "Palace Banquet Hall",
+            "details": "Formal reception dinner and blessing ceremony."
+        }
+    },
+    "photo_gallery": [
+        "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "RSVP_link": "https://example.com/rsvp/meera-arjun"
+}

@@ -1,0 +1,17 @@
+[
+    {
+        "slug": "rahul-ananya",
+        "template_id": "royal-maroon",
+        "data_id": "rahul-ananya"
+    },
+    {
+        "slug": "ananya-rohan",
+        "template_id": "temple-classic",
+        "data_id": "bangalore-classic"
+    },
+    {
+        "slug": "meera-arjun",
+        "template_id": "minimal-lotus",
+        "data_id": "bangalore-modern"
+    }
+]
